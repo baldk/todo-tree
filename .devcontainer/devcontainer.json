@@ -1,0 +1,22 @@
+{
+  "name": "todo-tree dev",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "node",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-vscode-remote.remote-containers",
+        "ms-vscode-remote.remote-wsl",
+        "spmeesseman.vscode-taskexplorer"
+      ],
+      "settings": {
+        "terminal.integrated.shellIntegration.enabled": true
+      }
+    }
+  },
+  "postCreateCommand": "npm ci"
+}

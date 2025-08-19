@@ -8,17 +8,16 @@
         "tasklist",
         "multi-root ready"
     ],
-    "version": "0.0.224",
+    "version": "0.0.224-fork.1",
     "license": "MIT",
     "icon": "resources/todo-tree.png",
-    "publisher": "Gruntfuggly",
+    "publisher": "baldk",
     "engines": {
         "vscode": "^1.72.0"
     },
-    "repository": "https://github.com/Gruntfuggly/todo-tree",
+    "repository": "https://github.com/baldk/todo-tree",
     "bugs": {
-        "url": "https://github.com/Gruntfuggly/todo-tree/issues",
-        "email": "gruntfuggly@googlemail.com"
+        "url": "https://github.com/baldk/todo-tree/issues"
     },
     "scripts": {
         "test": "qunit",
@@ -1199,12 +1198,12 @@
         "fast-strftime": "^1.1.1",
         "find": "^0.3.0",
         "micromatch": "^4.0.2",
-        "regexp-match-indices": "^1.0.2",
         "treeify": "^1.1.0"
     },
     "devDependencies": {
         "parse-code-context": "^1.0.0",
         "qunit": "^2.18.0",
+        "regexp-match-indices": "^1.0.2",
         "webpack": "^4.43.0",
         "webpack-cli": "^3.3.12"
     }
